@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "AutoElite | Premium Car Showroom",
+    "description": "AutoElite - a premium car showroom. Discover the best cars at competitive prices with complete after-sales service."
+  },
+  "topbar": {
+    "offer": "Limited offer: up to 15% off all new cars this month"
+  },
+  "nav": {
+    "cars": "Cars",
+    "features": "Services",
+    "stats": "About",
+    "contact": "Contact",
+    "bookAppointment": "Book a visit",
+    "call": "Call us"
+  },
+  "hero": {
+    "eyebrow": "The Kingdom's leading showroom",
+    "titleLine1": "Discover a world of",
+    "titleLine2": "luxury automobiles",
+    "titleLine3": "at prices you'll love",
+    "description": "We offer a distinguished collection of the latest new and used cars, carefully inspected, with full warranty and exceptional after-sales care.",
+    "browseCars": "Browse cars",
+    "bookTestDrive": "Book a test drive",
+    "statCars": "cars available",
+    "statBrands": "brands",
+    "statSupport": "support",
+    "dragToRotate": "Drag to rotate \u2014 every axis",
+    "warranty": "Full warranty",
+    "warrantyLength": "Up to 5 years",
+    "rating": "Customer rating"
+  },
+  "cars": {
+    "eyebrow": "Our collection",
+    "title": "Cars that suit your taste",
+    "subtitle": "Choose from a wide range of luxury and economy cars, each one carefully inspected to guarantee the highest quality standards.",
+    "filters": { "all": "All", "new": "New", "used": "Used", "suv": "SUV", "sedan": "Sedan" },
+    "viewAll": "View all cars",
+    "viewIn3d": "View in 3D",
+    "inquireWhatsapp": "Ask on WhatsApp",
+    "details": "Details",
+    "mileage": "Mileage",
+    "fuel": "Fuel",
+    "transmission": "Transmission",
+    "discount": "Discount",
+    "currency": "SAR",
+    "badges": { "new": "New", "used": "Used", "featured": "Featured" }
+  },
+  "features": {
+    "eyebrow": "Why us?",
+    "title": "Exceptional services built around you",
+    "subtitle": "A complete car-buying journey from day one through after-sales care, backed by a team that sweats the small details.",
+    "inspection": { "title": "Full inspection", "desc": "Every car passes 150 precise checkpoints by certified technicians before it's listed." },
+    "financing": { "title": "Easy financing", "desc": "Flexible plans that fit your budget, with trusted finance partners and no down payment." },
+    "delivery": { "title": "Free delivery", "desc": "We deliver your car to your doorstep anywhere in Saudi Arabia, at no cost." },
+    "returns": { "title": "Guaranteed returns", "desc": "A flexible 7-day return policy if the car isn't the right fit." },
+    "insurance": { "title": "Full insurance", "desc": "We arrange comprehensive insurance at competitive rates with top insurers." },
+    "maintenance": { "title": "Scheduled maintenance", "desc": "Complete maintenance packages that keep your car performing at its best for years." },
+    "tradein": { "title": "Trade-in", "desc": "Trade your old car for a new one with a fair valuation and competitive pricing." }
+  },
+  "stats": {
+    "sold": "cars sold",
+    "clients": "happy clients",
+    "brands": "brands",
+    "years": "years of experience"
+  },
+  "testimonials": {
+    "eyebrow": "What clients say",
+    "title": "Their trust is our success",
+    "review1": "A wonderful experience from start to finish. The car was in excellent condition and the team was very cooperative. I'd recommend them to everyone.",
+    "review2": "Best showroom I've dealt with. Financing was simple and the car arrived at my door within two days. Thank you!",
+    "review3": "Outstanding after-sales service. Whenever there's an issue they reach out right away and resolve it. That's what sets AutoElite apart.",
+    "bought": "Bought a"
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "title": "We're here to help",
+    "subtitle": "Whether you're after a specific car or need financing advice, our team is on hand around the clock.",
+    "address": "Address",
+    "addressValue": "Riyadh, King Fahd Road, near Kingdom Tower",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Working hours",
+    "hoursValue": "Sat \u2013 Thu: 9am \u2013 10pm",
+    "whatsapp": "WhatsApp",
+    "callNow": "Call now",
+    "form": {
+      "title": "Send an inquiry",
+      "subtitle": "We'll reply within an hour during business hours",
+      "name": "Full name",
+      "namePlaceholder": "Enter your name",
+      "nameError": "Please enter your name",
+      "phone": "Mobile number",
+      "phoneError": "Please enter a valid mobile number",
+      "carInterest": "Car of interest",
+      "chooseCar": "Choose a car",
+      "otherCar": "Another car",
+      "serviceType": "Service type",
+      "buy": "Buy a car",
+      "finance": "Financing inquiry",
+      "trade": "Trade-in",
+      "testDrive": "Test drive",
+      "message": "Your message",
+      "messagePlaceholder": "Write the details of your inquiry here...",
+      "submit": "Send inquiry",
+      "sending": "Sending...",
+      "success": "Your request has been sent! We'll be in touch soon.",
+      "error": "Please fix the errors in the form"
+    }
+  },
+  "cta": {
+    "title": "Start your journey to the perfect car today",
+    "subtitle": "Don't waste time searching. Contact us now and get an exclusive offer tailored to your budget and preferences.",
+    "whatsapp": "Chat on WhatsApp",
+    "call": "Call us now",
+    "whatsappMessage": "Hello, I'd like to ask about the cars available"
+  },
+  "footer": {
+    "about": "AutoElite showroom \u2014 the Kingdom's premier destination for buying and selling luxury cars since 2016.",
+    "quickLinks": "Quick links",
+    "popularCars": "Most requested cars",
+    "newsletter": "Newsletter",
+    "newsletterDesc": "Subscribe to get the latest offers and new arrivals",
+    "emailPlaceholder": "Your email address",
+    "newsletterSuccess": "Subscribed successfully",
+    "newsletterError": "Please enter a valid email",
+    "rights": "All rights reserved to AutoElite Showroom",
+    "privacy": "Privacy policy",
+    "terms": "Terms & conditions"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Toggle theme"
+  },
+  "language": {
+    "toggle": "Language",
+    "en": "English",
+    "ar": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+  },
+  "viewer": {
+    "title": "360\u00b0 viewer",
+    "close": "Close",
+    "resetView": "Reset view",
+    "autoRotate": "Auto-rotate",
+    "instructions": "Drag to orbit \u00b7 scroll to zoom \u00b7 works on every axis"
+  }
+}
